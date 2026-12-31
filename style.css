@@ -80,7 +80,7 @@ section:nth-of-type(even) { background: var(--panel); }
 /* Accomplishments and research */
 .rows > div, .papers li { padding-block: 1.25rem; border-top: 1px solid var(--line); }
 .rows > div:first-child, .papers li:first-child { border-top: 0; padding-top: 0; }
-.rows > div { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 0.25rem 2rem; }
+.rows > div { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 0.75rem 2rem; }
 .rows dd { grid-column: 2; }
 .papers p { margin-top: 0.25rem; color: var(--muted); }
 
