@@ -2,8 +2,8 @@
 :root {
   --ink: #3c3b48;
   --muted: #6a6977;
-  --blue: #1868c7;
-  --blue-dark: #114e98;
+  --blue: #4895f0;
+  --blue-dark: #1868c7;
   --tint: #e8f0fa;
   --panel: #f5f5f8;
   --line: #dedee6;
@@ -88,7 +88,7 @@ section:nth-of-type(even) { background: var(--panel); }
 .links { display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; }
 
 /* Placeholders: delete this rule once every .todo is filled in */
-.todo { width: fit-content; padding-inline: 0.3em; border-radius: 3px; background: var(--tint); color: var(--blue); }
+.todo { width: fit-content; padding-inline: 0.3em; border-radius: 3px; background: var(--tint); color: var(--muted); }
 
 /* Tablets and small laptops */
 @media (max-width: 60rem) {
