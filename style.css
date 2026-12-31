@@ -4,8 +4,8 @@
   --line: #e3e3e8;
   --panel: #f3f3f3;
   --sky: #4895f0; /* decoration only: too light for text on white */
-  --blue: #2855ff;
-  --blue-dark: #1b3fcc;
+  --blue: #1868c7;
+  --blue-dark: #114e98;
   --heading: Roboto, system-ui, sans-serif;
   --bar: 4rem;
 }
@@ -24,7 +24,7 @@ body {
 .wrap { width: min(100% - 2.5rem, 66rem); margin-inline: auto; }
 
 h1, h2, h3 { font-family: var(--heading); font-weight: 600; line-height: 1.15; text-wrap: balance; }
-h1 { font-size: clamp(2.25rem, 9vw, 5.25rem); font-weight: 400; letter-spacing: 0.04em; line-height: 1.05; text-transform: uppercase; }
+h1 { font-size: clamp(2.25rem, 5.8vw, 4.25rem); font-weight: 400; letter-spacing: 0.04em; line-height: 1.05; text-transform: uppercase; }
 h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); margin-bottom: 2.5rem; }
 h3 { font-size: 1.25rem; }
 
@@ -49,20 +49,19 @@ section.wrap + section.wrap { border-top: 1px solid var(--line); }
 .bar .name { color: var(--ink); font-size: 1.0625rem; letter-spacing: 0.06em; text-transform: uppercase; }
 
 /* Hero */
-.hero { padding-top: clamp(4rem, 12vw, 8rem); overflow-x: clip; }
+.hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center; }
+.photo { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0.75rem; }
 .lead { max-width: 38rem; margin-top: 1.75rem; font-size: clamp(1.125rem, 2.5vw, 1.375rem); line-height: 1.5; color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 2.25rem; font-family: var(--heading); font-weight: 500; }
 .button { padding: 0.8rem 1.4rem; border-radius: 0.5rem; background: var(--blue); color: #fff; text-decoration: none; }
 .button:hover { background: var(--blue-dark); color: #fff; }
-.trace { display: block; width: 100%; height: 7.5rem; overflow: visible; margin-top: clamp(2rem, 6vw, 4rem); }
-.trace path { fill: none; stroke: var(--sky); stroke-width: 3; stroke-linejoin: round; }
 
 /* About */
-.about { display: grid; grid-template-columns: 1fr 15rem; gap: 3rem; align-items: start; }
+.band { padding-block: clamp(3.5rem, 8vw, 6rem); background: var(--panel); }
+.about { display: grid; grid-template-columns: 13rem 1fr; gap: 3.5rem; }
+.about h2 { margin: 0; }
 .about p { max-width: 38rem; font-size: 1.1875rem; }
 .about p + p { margin-top: 1.25rem; }
-.about img { width: 100%; height: auto; border-radius: 0.75rem; }
-.photo { display: grid; place-items: center; aspect-ratio: 4 / 5; border-radius: 0.75rem; }
 
 /* Timeline */
 .timeline li { position: relative; display: grid; grid-template-columns: 13rem 1fr; gap: 3.5rem; padding-bottom: 3.5rem; }
@@ -83,20 +82,20 @@ section.wrap + section.wrap { border-top: 1px solid var(--line); }
 .papers p { margin-top: 0.4rem; color: var(--muted); }
 
 /* Contact */
-.contact { padding-block: clamp(3.5rem, 8vw, 6rem); background: var(--panel); }
 .contact ul { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; font-size: 1.1875rem; font-weight: 500; }
 
 /* Placeholders: delete this rule once every .todo is filled in */
-.todo { width: fit-content; background: #fff3c4; color: #6b4a00; outline: 1px dashed #c99a1a; outline-offset: 2px; }
-.photo.todo { width: 100%; }
+.todo { width: fit-content; background: #e4effd; color: var(--blue-dark); outline: 1px dashed var(--sky); outline-offset: 2px; }
+.photo.todo { display: grid; place-items: center; width: 100%; background: var(--sky); color: #fff; font: 600 1.5rem var(--heading); outline: 0; }
 
 @media (max-width: 45rem) {
   :root { --bar: 6rem; }
   .bar nav { flex-direction: column; align-items: stretch; justify-content: center; }
   .bar ul { justify-content: space-between; gap: 0.5rem; overflow-x: auto; }
   .bar ul a { font-size: 0.8125rem; }
-  .about { grid-template-columns: 1fr; gap: 2rem; }
-  .photo, .about img { max-width: 15rem; }
+  h1 { font-size: clamp(2.25rem, 10vw, 4.25rem); }
+  .hero, .about { grid-template-columns: 1fr; gap: 2rem; }
+  .photo { max-width: 26rem; }
   .timeline li { grid-template-columns: 1fr; gap: 0.35rem; padding-left: 2rem; }
   .timeline li::before, .timeline li::after { left: 0.4375rem; }
   .rows > div { grid-template-columns: 1fr; }

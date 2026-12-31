@@ -4,7 +4,7 @@ Single-page personal site. Plain HTML and CSS, no build step: open `index.html` 
 
 ## Filling in the placeholders
 
-Everything still missing is highlighted in yellow on the page and has `class="todo"` in `index.html`.
+Everything still missing is highlighted in blue on the page and has `class="todo"` in `index.html`.
 Replace the text and delete the class. To list what is left:
 
 ```bash
