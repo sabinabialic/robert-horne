@@ -50,7 +50,7 @@ section.wrap + section.wrap { border-top: 1px solid var(--line); }
 
 /* Hero */
 .hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center; }
-.photo { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0.75rem; }
+.photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0.75rem; }
 .lead { max-width: 38rem; margin-top: 1.75rem; font-size: clamp(1.125rem, 2.5vw, 1.375rem); line-height: 1.5; color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 2.25rem; font-family: var(--heading); font-weight: 500; }
 .button { padding: 0.8rem 1.4rem; border-radius: 0.5rem; background: var(--blue); color: #fff; text-decoration: none; }
@@ -86,7 +86,6 @@ section.wrap + section.wrap { border-top: 1px solid var(--line); }
 
 /* Placeholders: delete this rule once every .todo is filled in */
 .todo { width: fit-content; background: #e4effd; color: var(--blue-dark); outline: 1px dashed var(--sky); outline-offset: 2px; }
-.photo.todo { display: grid; place-items: center; width: 100%; background: var(--sky); color: #fff; font: 600 1.5rem var(--heading); outline: 0; }
 
 @media (max-width: 45rem) {
   :root { --bar: 6rem; }
