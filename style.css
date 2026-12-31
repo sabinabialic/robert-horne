@@ -3,7 +3,6 @@
   --ink: #3c3b48;
   --muted: #6a6977;
   --blue: #4895f0;
-  --blue-text: #2670c9; /* same blue, deep enough to read at small sizes */
   --blue-dark: #1868c7;
   --panel: #f2f7fe;
   --line: #d5e3f5;
@@ -23,12 +22,12 @@ body {
   background: #fff;
 }
 
-h1, h2, h3, dt, .bar, .button, .when, .links { font-family: var(--heading); }
-h1, h2, h3 { line-height: 1.2; font-weight: 500; }
+h1, h2, h3, h4, dt, .bar, .button, .when, .links { font-family: var(--heading); }
+h1, h2, h3, h4 { line-height: 1.2; font-weight: 500; }
 h1 { font-size: clamp(2.25rem, 5.8vw, 4rem); font-weight: 400; letter-spacing: 0.04em; text-transform: uppercase; }
 h2 { font-size: 1.75rem; }
 h2::after { content: ""; display: block; width: 2.5rem; height: 3px; margin-top: 0.75rem; border-radius: 2px; background: var(--blue); }
-h3 { font-size: 1.25rem; }
+h3, h4 { font-size: 1.25rem; }
 dt, .button, .when, .links { font-weight: 500; }
 
 a { color: var(--blue); text-underline-offset: 0.2em; }
@@ -66,24 +65,25 @@ section:nth-of-type(even) { background: var(--panel); }
 /* About */
 .prose { max-width: 40rem; }
 .prose p + p { margin-top: 1.25rem; }
-.prose p:first-child { font-size: 1.25rem; }
 
-/* Timeline */
+/* Timeline: study and work overlap, so each gets its own line */
+.career h3 { margin-bottom: 1.25rem; color: var(--muted); font-size: 1rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.career ol + h3 { margin-top: 3.5rem; }
 .timeline li { position: relative; padding: 0 0 2.75rem 2.25rem; }
 .timeline li:last-child { padding-bottom: 0; }
 .timeline li::before { content: ""; position: absolute; left: 0.375rem; top: 0.9rem; bottom: -0.9rem; width: 2px; margin-left: -1px; background: var(--line); }
 .timeline li:last-child::before { display: none; }
 .timeline li::after { content: ""; position: absolute; left: 0; top: 0.5rem; width: 0.75rem; height: 0.75rem; border: 2px solid var(--blue); border-radius: 50%; background: #fff; }
-.timeline li:first-child::after { background: var(--blue); }
-.when { color: var(--blue-text); font-size: 0.9375rem; }
-.timeline h3 { margin-top: 0.25rem; }
+.timeline:first-of-type li:first-child::after { background: var(--blue); }
+.when { color: var(--blue); font-size: 1rem; }
+.timeline h4 { margin-top: 0.25rem; }
 .where { margin-block: 0.25rem 0.5rem; color: var(--muted); }
 
-/* Accomplishments and research */
+/* Research and accomplishments */
 .rows > div, .papers li { padding-block: 1.25rem; border-top: 1px solid var(--line); }
 .rows > div:first-child, .papers li:first-child { border-top: 0; padding-top: 0; }
 .rows > div { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 1.25rem 2rem; }
-.rows dt { color: var(--blue-text); }
+.rows dt { color: var(--blue); }
 .rows dd { grid-column: 2; display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1.5rem; align-items: baseline; }
 .rows h3 { font-size: 1.0625rem; }
 .rows .where { margin-bottom: 0; }
@@ -126,7 +126,6 @@ section:nth-of-type(even) { background: var(--panel); }
 
   .split { grid-template-columns: 1fr; gap: 1.5rem; }
   h2::after { margin-inline: auto; }
-  .prose p:first-child { font-size: 1.125rem; }
   .rows dd { grid-template-columns: 1fr; }
   .links { flex-direction: column; align-items: center; }
 
